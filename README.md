@@ -84,18 +84,19 @@ Each week, I'll post links for lecture slides and R coding-related material belo
 - [Data lab resources](coding-activities/data-lab-activity)
   - The R code and data documentation are available at this link
   - We'll work through the lab together during class
-- [Capstone Sample Tables](handouts/ECON%20490%20Capstone%20-%20Sample%20Tables.docx)
-  - Sample tables that you can use to create your own regression output tables
 - Submit your R code and a Word document with your plot and tables to Canvas before the end of class
 
 ## Week 9: _Wednesday (10/21)_
 
-**Topics:** Estimating your main specification; interpreting regression output
+**Topics:** Capstone data lab; estimating your main specification and interpreting regression output
 
-- Capstone Data Lab Handout _(updating)_ <!--relink:[Capstone Data Lab Handout](handouts/ECON-490-Capstone-Data-Lab.md)-->
-  - Bring your own data and any code you've written so far
-  - You'll analyze your capstone data and produce output similar to what we generated during the Week 8 Data Lab
-- Your results table and figure are submitted before the end of class
+- [Capstone Data Lab Analysis Template (R Code)](coding-activities/capstone-data-lab/ECON-490-Capstone-Analysis-Template.R)
+  - Starting point for your analysis script; full instructions are on the Capstone Data Lab Canvas assignments page
+  - Bring your capstone data and any cleaning code you've written so far
+  - You'll produce output similar to the Week 8 Data Lab, but using your own data
+- [Capstone Sample Tables](handouts/ECON%20490%20Capstone%20-%20Sample%20Tables.docx)
+  - Sample tables that you can use to create your own regression output tables
+- Submit your data cleaning script, analysis script, working data set (.Rds), and Word document to Canvas before the end of class
 
 ## Week 10: _Wednesday (10/28)_
 
