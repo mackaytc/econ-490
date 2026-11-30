@@ -125,15 +125,14 @@ Each week, I'll post links for lecture slides and R coding-related material belo
 
 ## Week 14: _Wednesday (12/2)_
 
-**Topics:** Capstone paper research presentations (Pt. 1)
-
-- Presentations are split over Weeks 14 and 15 so everyone has adequate time to present
-- Slides must be uploaded before the start of class
-- Uploading your slides on time and attending class earns full credit for this week's in-class activity
+- No class this week to give you additional time to work on your presentations and final papers
+- Complete the short check-in survey posted on Canvas to let me know how your project is going and whether you have any questions
+- Completing the survey earns full credit for this week's in-class activity
 
 ## Week 15: _Wednesday (12/9)_
 
-**Topics:** Capstone paper research presentations (Pt. 2)
+**Topics:** Capstone paper research presentations
 
-- Attending class earns full credit for this week's in-class activity
+- Everyone presents their capstone project during class this week
+- Slides must be uploaded before the start of class
 - Final capstone papers are due at the end of Finals week (Friday, 12/18)
